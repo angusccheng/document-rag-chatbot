@@ -1,4 +1,4 @@
-# Intelligent Document RAG Chatbot
+# Document RAG Chatbot
 
 A Retrieval-Augmented Generation (RAG) chatbot built with Python, Gradio, FAISS, Sentence Transformers, and Gemini. The application allows users to upload PDF documents, process them into searchable chunks, and ask questions grounded in the uploaded content.
 
